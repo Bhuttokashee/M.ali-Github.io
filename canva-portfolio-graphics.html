@@ -1,0 +1,1591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canva Portfolio — Muhammad Ali Bhutto</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Oswald:wght@300;400;500;600;700&family=Raleway:wght@300;400;700;800;900&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #111;
+  font-family: 'DM Sans', sans-serif;
+  padding: 40px 20px 80px;
+  color: #fff;
+}
+
+/* PAGE HEADER */
+.page-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.page-header h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 0.06em;
+  color: #e8ff47;
+  margin-bottom: 8px;
+}
+.page-header p {
+  font-size: 14px;
+  color: #666;
+  font-family: 'DM Sans', sans-serif;
+  letter-spacing: 0.05em;
+}
+.page-header .subtitle {
+  display: inline-block;
+  margin-top: 10px;
+  background: rgba(232,255,71,0.08);
+  border: 1px solid rgba(232,255,71,0.2);
+  color: #e8ff47;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 16px;
+  border-radius: 20px;
+}
+
+/* SECTION */
+.section-head {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #555;
+  margin: 60px 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.section-head::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #222;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+/* CARD WRAPPER */
+.card-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card-label {
+  font-size: 11px;
+  color: #555;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-family: 'DM Sans', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.card-label span {
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  padding: 2px 8px;
+  border-radius: 3px;
+  color: #777;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+}
+
+/* ====================================================
+   GRAPHIC 1 — Instagram Square Post: Fitness Brand
+   ==================================================== */
+.ig-fitness {
+  width: 100%;
+  aspect-ratio: 1/1;
+  position: relative;
+  overflow: hidden;
+  background: #0a0a0a;
+  border-radius: 4px;
+}
+.ig-fitness .bg-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a0a 40%, #0d1a00 100%);
+}
+.ig-fitness .bg-circle1 {
+  position: absolute;
+  width: 120%; height: 120%;
+  top: -30%; left: -20%;
+  background: radial-gradient(ellipse, rgba(180,255,0,0.12) 0%, transparent 65%);
+}
+.ig-fitness .bg-circle2 {
+  position: absolute;
+  width: 80%; height: 80%;
+  bottom: -20%; right: -10%;
+  background: radial-gradient(ellipse, rgba(255,200,0,0.07) 0%, transparent 60%);
+}
+.ig-fitness .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 7%;
+}
+.ig-fitness .tag {
+  display: inline-block;
+  background: #b4ff00;
+  color: #000;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(8px, 1.4vw, 12px);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 2px;
+  align-self: flex-start;
+}
+.ig-fitness .main-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8% 0;
+}
+.ig-fitness .big-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(50px, 14vw, 110px);
+  line-height: 0.85;
+  color: #b4ff00;
+  letter-spacing: -0.02em;
+}
+.ig-fitness .big-num sup {
+  font-size: 0.3em;
+  vertical-align: top;
+  margin-top: 0.2em;
+  color: rgba(180,255,0,0.6);
+}
+.ig-fitness .tagline {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(16px, 4vw, 30px);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+  color: #fff;
+  margin-top: 8px;
+}
+.ig-fitness .sub {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(9px, 1.6vw, 13px);
+  color: rgba(255,255,255,0.45);
+  font-weight: 300;
+  margin-top: 10px;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+}
+.ig-fitness .bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ig-fitness .handle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: clamp(8px, 1.4vw, 11px);
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 0.08em;
+}
+.ig-fitness .dots {
+  display: flex;
+  gap: 4px;
+}
+.ig-fitness .dots span {
+  width: clamp(5px, 1vw, 7px);
+  height: clamp(5px, 1vw, 7px);
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+}
+.ig-fitness .dots span.active { background: #b4ff00; }
+
+/* ====================================================
+   GRAPHIC 2 — Instagram Post: Fashion/Lifestyle
+   ==================================================== */
+.ig-fashion {
+  width: 100%;
+  aspect-ratio: 1/1;
+  position: relative;
+  overflow: hidden;
+  background: #faf6f0;
+  border-radius: 4px;
+}
+.ig-fashion .stripe {
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 42%;
+  background: #1a1a1a;
+}
+.ig-fashion .stripe-accent {
+  position: absolute;
+  top: 0; left: 41.5%; bottom: 0;
+  width: 2px;
+  background: #c8a96e;
+}
+.ig-fashion .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+  gap: 6%;
+}
+.ig-fashion .left-col {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 84%;
+}
+.ig-fashion .season {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: clamp(7px, 1.2vw, 10px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.ig-fashion .logo-area {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(10px, 2vw, 16px);
+  color: #c8a96e;
+  letter-spacing: 0.04em;
+}
+.ig-fashion .right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(8px, 2%, 16px);
+}
+.ig-fashion .new-badge {
+  display: inline-block;
+  background: #c8a96e;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(7px, 1.1vw, 9px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 1px;
+  align-self: flex-start;
+}
+.ig-fashion .main-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(22px, 6vw, 46px);
+  line-height: 0.9;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+}
+.ig-fashion .main-title em {
+  font-style: italic;
+  color: #c8a96e;
+}
+.ig-fashion .desc {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(8px, 1.4vw, 11px);
+  color: #888;
+  font-weight: 300;
+  line-height: 1.6;
+  letter-radius: 0.02em;
+}
+.ig-fashion .cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(7px, 1.2vw, 10px);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  padding-top: clamp(4px, 1%, 8px);
+  border-top: 1px solid #ddd;
+  align-self: flex-start;
+}
+.ig-fashion .cta::after {
+  content: '→';
+  font-size: 1.2em;
+}
+
+/* ====================================================
+   GRAPHIC 3 — Instagram Story: Motivational Quote
+   ==================================================== */
+.ig-story-quote {
+  width: 100%;
+  aspect-ratio: 9/16;
+  position: relative;
+  overflow: hidden;
+  background: #0e0e1a;
+  border-radius: 4px;
+}
+.ig-story-quote .bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #0e0e1a 0%, #1a0e2e 50%, #0e1a1a 100%);
+}
+.ig-story-quote .orb1 {
+  position: absolute;
+  width: 70%; height: 50%;
+  top: 5%; right: -10%;
+  background: radial-gradient(ellipse, rgba(120,60,255,0.25) 0%, transparent 70%);
+}
+.ig-story-quote .orb2 {
+  position: absolute;
+  width: 60%; height: 50%;
+  bottom: 10%; left: -10%;
+  background: radial-gradient(ellipse, rgba(0,200,200,0.15) 0%, transparent 70%);
+}
+.ig-story-quote .lines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 40px,
+    rgba(255,255,255,0.015) 40px,
+    rgba(255,255,255,0.015) 41px
+  );
+}
+.ig-story-quote .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8% 7%;
+  text-align: center;
+}
+.ig-story-quote .top-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(7px, 1.2vw, 11px);
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.ig-story-quote .top-bar .dot {
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: #7c3cff;
+}
+.ig-story-quote .middle {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 3%, 24px);
+  padding: 5% 0;
+}
+.ig-story-quote .big-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px, 10vw, 80px);
+  color: rgba(124,60,255,0.3);
+  line-height: 0.6;
+}
+.ig-story-quote .quote-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(16px, 4vw, 28px);
+  line-height: 1.4;
+  color: #fff;
+  letter-spacing: 0.01em;
+}
+.ig-story-quote .quote-text em {
+  color: #a78bfa;
+  font-style: normal;
+  font-weight: 700;
+}
+.ig-story-quote .divider {
+  width: 40px;
+  height: 1px;
+  background: rgba(167,139,250,0.4);
+}
+.ig-story-quote .author {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: clamp(8px, 1.5vw, 12px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.ig-story-quote .bottom-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.ig-story-quote .handle-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(8px, 1.5vw, 12px);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a78bfa;
+}
+.ig-story-quote .story-bar {
+  display: flex;
+  gap: 4px;
+}
+.ig-story-quote .story-bar span {
+  height: 2px;
+  width: clamp(20px, 5vw, 36px);
+  background: rgba(255,255,255,0.2);
+  border-radius: 2px;
+}
+.ig-story-quote .story-bar span.done { background: #fff; }
+.ig-story-quote .story-bar span.active { background: rgba(255,255,255,0.7); }
+
+/* ====================================================
+   GRAPHIC 4 — YouTube Thumbnail
+   ==================================================== */
+.yt-thumb {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+  overflow: hidden;
+  background: #0a0a0a;
+  border-radius: 4px;
+}
+.yt-thumb .bg-split {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, #ff2d2d 0%, #ff6b00 100%);
+  clip-path: polygon(0 0, 60% 0, 50% 100%, 0 100%);
+}
+.yt-thumb .bg-dark {
+  position: absolute;
+  inset: 0;
+  background: #080808;
+  clip-path: polygon(60% 0, 100% 0, 100% 100%, 50% 100%);
+}
+.yt-thumb .bg-pattern {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(255,255,255,0.025) 10px,
+    rgba(255,255,255,0.025) 11px
+  );
+}
+.yt-thumb .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 6%;
+  gap: 4%;
+}
+.yt-thumb .left {
+  width: 52%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 1.5%, 10px);
+}
+.yt-thumb .ep-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 3px 10px;
+  border-radius: 2px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(6px, 1vw, 9px);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.6);
+  align-self: flex-start;
+}
+.yt-thumb .main-title {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: clamp(18px, 5vw, 42px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  color: #fff;
+}
+.yt-thumb .highlight {
+  color: #ff2d2d;
+  -webkit-text-stroke: 0px;
+  text-shadow: 0 0 30px rgba(255,45,45,0.5);
+}
+.yt-thumb .sub-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-size: clamp(7px, 1.3vw, 11px);
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+}
+.yt-thumb .right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(4px, 1.5%, 12px);
+}
+.yt-thumb .big-stat {
+  text-align: right;
+}
+.yt-thumb .stat-num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(30px, 8vw, 64px);
+  color: #fff;
+  line-height: 0.9;
+  letter-spacing: 0.02em;
+}
+.yt-thumb .stat-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(6px, 1vw, 9px);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+}
+.yt-thumb .yt-logo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(7px, 1.1vw, 10px);
+  color: rgba(255,255,255,0.2);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.yt-thumb .yt-logo .yt-icon {
+  background: #ff0000;
+  color: #fff;
+  padding: 2px 5px;
+  border-radius: 2px;
+  font-size: 0.9em;
+}
+
+/* ====================================================
+   GRAPHIC 5 — TikTok Cover / Content Post
+   ==================================================== */
+.tiktok-post {
+  width: 100%;
+  aspect-ratio: 9/16;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #000;
+}
+.tiktok-post .bg-mesh {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 30%, rgba(255,0,80,0.35) 0%, transparent 60%),
+    radial-gradient(ellipse 70% 60% at 80% 70%, rgba(0,240,255,0.25) 0%, transparent 60%),
+    #000;
+}
+.tiktok-post .noise {
+  position: absolute;
+  inset: 0;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.tiktok-post .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 7%;
+}
+.tiktok-post .top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.tiktok-post .platform-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(8px, 1.5vw, 12px);
+  color: #fff;
+}
+.tiktok-post .tiktok-icon {
+  width: clamp(18px, 4vw, 28px);
+  height: clamp(18px, 4vw, 28px);
+  background: #000;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: clamp(10px, 2vw, 15px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+.tiktok-post .live-tag {
+  background: #ff0050;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(6px, 1vw, 9px);
+  letter-spacing: 0.12em;
+  padding: 3px 8px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+.tiktok-post .center-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: clamp(10px, 2.5%, 20px);
+  padding: 5% 0;
+}
+.tiktok-post .viral-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: clamp(8px, 1.8vw, 14px);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+}
+.tiktok-post .main-hook {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 700;
+  font-size: clamp(26px, 7vw, 54px);
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: #fff;
+  text-shadow: 0 0 40px rgba(255,0,80,0.5);
+}
+.tiktok-post .main-hook .neon-r { color: #ff0050; }
+.tiktok-post .main-hook .neon-b { color: #00f0ff; }
+.tiktok-post .hook-sub {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(9px, 1.8vw, 14px);
+  color: rgba(255,255,255,0.55);
+  line-height: 1.5;
+  font-weight: 300;
+}
+.tiktok-post .duet-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 1.5%, 10px);
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: clamp(6px, 1.5%, 10px) clamp(12px, 3%, 20px);
+  border-radius: 30px;
+}
+.tiktok-post .duet-strip span {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: clamp(7px, 1.3vw, 10px);
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.6);
+  text-transform: uppercase;
+}
+.tiktok-post .duet-strip .hl { color: #ff0050; font-weight: 800; }
+.tiktok-post .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.tiktok-post .hashtags {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(7px, 1.3vw, 10px);
+  color: rgba(255,255,255,0.4);
+  line-height: 1.8;
+}
+.tiktok-post .hashtags span { color: #00f0ff; font-weight: 500; }
+.tiktok-post .side-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(8px, 2%, 14px);
+}
+.tiktok-post .action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.tiktok-post .action-icon {
+  width: clamp(28px, 6vw, 42px);
+  height: clamp(28px, 6vw, 42px);
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: clamp(12px, 2.5vw, 18px);
+}
+.tiktok-post .action-count {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(6px, 1vw, 8px);
+  color: rgba(255,255,255,0.5);
+}
+
+/* ====================================================
+   GRAPHIC 6 — Facebook Page Post: Restaurant
+   ==================================================== */
+.fb-food {
+  width: 100%;
+  aspect-ratio: 1/1;
+  position: relative;
+  overflow: hidden;
+  background: #1a0a00;
+  border-radius: 4px;
+}
+.fb-food .bg-warm {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 70% at 60% 40%, rgba(200,80,0,0.3) 0%, transparent 65%),
+              radial-gradient(ellipse 50% 50% at 20% 80%, rgba(180,120,0,0.2) 0%, transparent 60%),
+              linear-gradient(135deg, #1a0a00, #0a0800);
+}
+.fb-food .top-banner {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 50%;
+  background: linear-gradient(180deg, rgba(200,80,0,0.15) 0%, transparent 100%);
+}
+.fb-food .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 7%;
+}
+.fb-food .food-icon-area {
+  display: flex;
+  justify-content: center;
+  padding-top: 3%;
+}
+.fb-food .dish-emoji {
+  font-size: clamp(50px, 14vw, 100px);
+  filter: drop-shadow(0 10px 30px rgba(200,100,0,0.4));
+  line-height: 1;
+}
+.fb-food .text-area {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 2%, 14px);
+  align-items: flex-start;
+}
+.fb-food .special-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(230,100,0,0.15);
+  border: 1px solid rgba(230,100,0,0.3);
+  padding: 3px 10px;
+  border-radius: 2px;
+}
+.fb-food .special-tag span {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(6px, 1.1vw, 9px);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #e06400;
+}
+.fb-food .dish-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(22px, 6vw, 46px);
+  line-height: 0.9;
+  color: #fff;
+  letter-spacing: -0.01em;
+}
+.fb-food .dish-name em {
+  font-style: italic;
+  color: #e88a3a;
+}
+.fb-food .price-row {
+  display: flex;
+  align-items: baseline;
+  gap: clamp(8px, 2%, 14px);
+}
+.fb-food .price {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(28px, 7vw, 56px);
+  color: #e88a3a;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+.fb-food .price-old {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(12px, 2.5vw, 18px);
+  color: rgba(255,255,255,0.25);
+  text-decoration: line-through;
+}
+.fb-food .cta-btn {
+  display: inline-block;
+  background: #e06400;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  font-size: clamp(7px, 1.3vw, 11px);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  padding: clamp(6px, 1.5%, 10px) clamp(16px, 4%, 24px);
+  border-radius: 2px;
+}
+.fb-food .bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.fb-food .restaurant {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(9px, 1.6vw, 13px);
+  color: rgba(255,255,255,0.3);
+  letter-spacing: 0.04em;
+}
+.fb-food .fb-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(6px, 1vw, 8px);
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.2);
+  text-transform: uppercase;
+}
+
+/* ====================================================
+   GRAPHIC 7 — Instagram Carousel Slide: Tips Post
+   ==================================================== */
+.ig-tips {
+  width: 100%;
+  aspect-ratio: 1/1;
+  position: relative;
+  overflow: hidden;
+  background: #f8f4ff;
+  border-radius: 4px;
+}
+.ig-tips .bg-shapes {
+  position: absolute;
+  inset: 0;
+}
+.ig-tips .shape1 {
+  position: absolute;
+  width: 55%; height: 55%;
+  top: -10%; right: -10%;
+  background: #7c3aed;
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+  opacity: 0.08;
+}
+.ig-tips .shape2 {
+  position: absolute;
+  width: 40%; height: 40%;
+  bottom: -5%; left: 5%;
+  background: #7c3aed;
+  border-radius: 50%;
+  opacity: 0.05;
+}
+.ig-tips .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8%;
+}
+.ig-tips .slide-num {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ig-tips .num {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(40px, 10vw, 80px);
+  color: #7c3aed;
+  line-height: 1;
+  opacity: 0.15;
+}
+.ig-tips .carousel-dots {
+  display: flex;
+  gap: 5px;
+}
+.ig-tips .carousel-dots span {
+  width: clamp(5px, 1vw, 7px);
+  height: clamp(5px, 1vw, 7px);
+  border-radius: 50%;
+  background: #ddd;
+}
+.ig-tips .carousel-dots span.active {
+  background: #7c3aed;
+  width: clamp(14px, 2.5vw, 20px);
+  border-radius: 10px;
+}
+.ig-tips .tip-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(10px, 2.5%, 18px);
+  padding: 3% 0;
+}
+.ig-tips .tip-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(124,58,237,0.1);
+  border: 1px solid rgba(124,58,237,0.2);
+  padding: 3px 10px;
+  border-radius: 20px;
+  align-self: flex-start;
+}
+.ig-tips .tip-category span {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(6px, 1vw, 9px);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7c3aed;
+}
+.ig-tips .tip-title {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 900;
+  font-size: clamp(20px, 5.5vw, 42px);
+  line-height: 1;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+}
+.ig-tips .tip-title span { color: #7c3aed; }
+.ig-tips .tip-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(9px, 1.6vw, 13px);
+  color: #666;
+  line-height: 1.6;
+  font-weight: 400;
+}
+.ig-tips .tip-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ig-tips .swipe-hint {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(7px, 1.2vw, 10px);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.ig-tips .brand-name {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 900;
+  font-size: clamp(9px, 1.6vw, 13px);
+  letter-spacing: 0.08em;
+  color: #7c3aed;
+}
+
+/* ====================================================
+   GRAPHIC 8 — Instagram Reel Cover: Travel
+   ==================================================== */
+.ig-travel {
+  width: 100%;
+  aspect-ratio: 9/16;
+  position: relative;
+  overflow: hidden;
+  background: #001a2e;
+  border-radius: 4px;
+}
+.ig-travel .sky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+    #000b18 0%,
+    #001a3a 30%,
+    #002a50 55%,
+    #00356b 70%,
+    #004080 80%,
+    #1a5e8a 90%,
+    #2e7ab0 100%
+  );
+}
+.ig-travel .stars {
+  position: absolute;
+  inset: 0;
+}
+.ig-travel .stars::before {
+  content: '⋅ · ⋅ · · ⋅ · ⋅ ⋅ · ⋅ · · ⋅ · ⋅ · ⋅ · ⋅ · ⋅ · ⋅ · ⋅ ⋅ · ⋅';
+  position: absolute;
+  top: 5%; left: 5%; right: 5%;
+  font-size: clamp(8px, 1.5vw, 12px);
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.4em;
+  line-height: 2.5;
+  word-spacing: 6px;
+}
+.ig-travel .horizon-glow {
+  position: absolute;
+  bottom: 35%;
+  left: 0; right: 0;
+  height: 20%;
+  background: linear-gradient(0deg, rgba(255,160,50,0.2) 0%, transparent 100%);
+}
+.ig-travel .sun {
+  position: absolute;
+  width: 15%; height: 0;
+  padding-bottom: 15%;
+  background: radial-gradient(circle, #ffdd88 0%, #ff8c00 40%, transparent 70%);
+  border-radius: 50%;
+  bottom: 36%;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 clamp(20px, 5vw, 60px) rgba(255,180,50,0.4);
+}
+.ig-travel .mountains {
+  position: absolute;
+  bottom: 28%;
+  left: 0; right: 0;
+  height: 15%;
+  background:
+    linear-gradient(transparent 30%, #001a2e 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 60'%3E%3Cpolygon points='0,60 40,10 80,35 120,5 160,30 200,0 240,25 280,8 320,30 360,12 400,25 400,60' fill='%23002240'/%3E%3C/svg%3E") no-repeat bottom/cover;
+}
+.ig-travel .water {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 30%;
+  background: linear-gradient(0deg,
+    #001020 0%,
+    #001830 40%,
+    #002a50 80%,
+    transparent 100%
+  );
+}
+.ig-travel .water::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 4px,
+    rgba(100,180,255,0.04) 4px,
+    rgba(100,180,255,0.04) 5px
+  );
+}
+.ig-travel .content {
+  position: relative;
+  z-index: 2;
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 7%;
+}
+.ig-travel .top-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.ig-travel .location-tag {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(7px, 1.2vw, 10px);
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.06em;
+}
+.ig-travel .reel-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(7px, 1.2vw, 10px);
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.ig-travel .play-circle {
+  width: clamp(18px, 4vw, 28px);
+  height: clamp(18px, 4vw, 28px);
+  border: 1.5px solid rgba(255,255,255,0.4);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: clamp(8px, 1.5vw, 11px);
+}
+.ig-travel .bottom-text {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 2%, 14px);
+}
+.ig-travel .dest-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(28px, 7.5vw, 60px);
+  line-height: 0.9;
+  color: #fff;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.6);
+  letter-spacing: -0.01em;
+}
+.ig-travel .dest-name em {
+  font-style: italic;
+  color: #ffcc66;
+}
+.ig-travel .travel-meta {
+  display: flex;
+  gap: clamp(10px, 3%, 20px);
+  flex-wrap: wrap;
+}
+.ig-travel .meta-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(7px, 1.3vw, 10px);
+  color: rgba(255,255,255,0.55);
+}
+.ig-travel .meta-icon { font-size: clamp(9px, 1.5vw, 12px); }
+.ig-travel .watch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,204,102,0.15);
+  border: 1px solid rgba(255,204,102,0.3);
+  padding: clamp(7px, 1.5%, 11px) clamp(14px, 3%, 20px);
+  border-radius: 30px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: clamp(7px, 1.2vw, 10px);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #ffcc66;
+  align-self: flex-start;
+}
+
+/* ====================================================
+   DOWNLOAD SECTION
+   ==================================================== */
+.download-section {
+  max-width: 1200px;
+  margin: 60px auto 0;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 32px;
+  background: #141414;
+  text-align: center;
+}
+.download-section h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+  color: #e8ff47;
+  margin-bottom: 12px;
+}
+.download-section p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto 24px;
+}
+.dl-tips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  text-align: left;
+}
+.dl-tip {
+  background: #1a1a1a;
+  border: 1px solid #222;
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+.dl-tip .t-label {
+  font-size: 10px;
+  color: #e8ff47;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.dl-tip .t-val {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .grid-3, .grid-2, .grid-4 { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <h1>Canva Portfolio Graphics</h1>
+  <p>Muhammad Ali Bhutto — Video Editor & Social Media Manager</p>
+  <div class="subtitle">8 Sample Designs · Multiple Niches · Ready to Screenshot & Upload</div>
+</div>
+
+<!-- =================== ROW 1: SQUARE POSTS =================== -->
+<div class="section-head">📸 Instagram Square Posts (1080×1080)</div>
+<div class="grid grid-3">
+
+  <!-- GRAPHIC 1: FITNESS -->
+  <div class="card-wrap">
+    <div class="card-label">Fitness Brand Post <span>1080×1080</span></div>
+    <div class="ig-fitness">
+      <div class="bg-gradient"></div>
+      <div class="bg-circle1"></div>
+      <div class="bg-circle2"></div>
+      <div class="content">
+        <div class="tag">New Program</div>
+        <div class="main-text">
+          <div class="big-num">30<sup>DAY</sup></div>
+          <div class="tagline">Transform<br>Your Body</div>
+          <div class="sub">No gym needed · Home workout<br>Start today — results in weeks</div>
+        </div>
+        <div class="bottom-row">
+          <div class="handle">@fitnesswithali</div>
+          <div class="dots">
+            <span class="active"></span>
+            <span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAPHIC 2: FASHION -->
+  <div class="card-wrap">
+    <div class="card-label">Fashion / Lifestyle Post <span>1080×1080</span></div>
+    <div class="ig-fashion">
+      <div class="stripe"></div>
+      <div class="stripe-accent"></div>
+      <div class="content">
+        <div class="left-col">
+          <div class="season">S/S 2024</div>
+          <div class="logo-area">Élite<br>Mode</div>
+        </div>
+        <div class="right-col">
+          <div class="new-badge">New Arrival</div>
+          <div class="main-title">Minimal<br><em>Luxury</em><br>Edit</div>
+          <div class="desc">Crafted for the modern<br>wardrobe. Timeless pieces<br>for every occasion.</div>
+          <div class="cta">Shop the Collection</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAPHIC 7: TIPS CAROUSEL -->
+  <div class="card-wrap">
+    <div class="card-label">Carousel Tips Slide <span>1080×1080</span></div>
+    <div class="ig-tips">
+      <div class="bg-shapes">
+        <div class="shape1"></div>
+        <div class="shape2"></div>
+      </div>
+      <div class="content">
+        <div class="slide-num">
+          <div class="num">03</div>
+          <div class="carousel-dots">
+            <span class="active"></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="tip-body">
+          <div class="tip-category"><span>📱 Social Media Tip</span></div>
+          <div class="tip-title">Post at the<br><span>Right Time</span><br>Every Day</div>
+          <div class="tip-text">Consistency beats perfection.<br>Schedule posts at 7AM, 12PM &amp; 8PM<br>for maximum reach on Instagram.</div>
+        </div>
+        <div class="tip-cta">
+          <div class="swipe-hint">Swipe for more →</div>
+          <div class="brand-name">@ContentByAli</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- =================== ROW 2: STORIES & REELS =================== -->
+<div class="section-head">🎬 Instagram Stories & Reel Covers (1080×1920)</div>
+<div class="grid grid-4">
+
+  <!-- GRAPHIC 3: MOTIVATIONAL QUOTE STORY -->
+  <div class="card-wrap">
+    <div class="card-label">Quote Story <span>9:16</span></div>
+    <div class="ig-story-quote">
+      <div class="bg"></div>
+      <div class="orb1"></div>
+      <div class="orb2"></div>
+      <div class="lines"></div>
+      <div class="content">
+        <div class="top-bar">
+          <div class="dot"></div>
+          Daily Motivation
+        </div>
+        <div class="middle">
+          <div class="big-quote">"</div>
+          <div class="quote-text">
+            Your content is your<br><em>greatest asset.</em><br>Invest in it daily.
+          </div>
+          <div class="divider"></div>
+          <div class="author">— Content Creator Mindset</div>
+        </div>
+        <div class="bottom-bar">
+          <div class="handle-text">@MuhammadAliBhutto</div>
+          <div class="story-bar">
+            <span class="done"></span>
+            <span class="done"></span>
+            <span class="active"></span>
+            <span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAPHIC 5: TIKTOK -->
+  <div class="card-wrap">
+    <div class="card-label">TikTok Post Cover <span>9:16</span></div>
+    <div class="tiktok-post">
+      <div class="bg-mesh"></div>
+      <div class="noise"></div>
+      <div class="content">
+        <div class="top">
+          <div class="platform-badge">
+            <div class="tiktok-icon">♪</div>
+            TikTok
+          </div>
+          <div class="live-tag">Trending</div>
+        </div>
+        <div class="center-content">
+          <div class="viral-text">✦ Watch This ✦</div>
+          <div class="main-hook">
+            <span class="neon-r">Stop</span><br>
+            The<br>
+            <span class="neon-b">Scroll</span>
+          </div>
+          <div class="hook-sub">5 editing tricks that<br>doubled my views overnight</div>
+          <div class="duet-strip">
+            <span>CapCut</span>
+            <span style="color:rgba(255,255,255,0.2)">·</span>
+            <span class="hl">2.4M Views</span>
+            <span style="color:rgba(255,255,255,0.2)">·</span>
+            <span>#VideoEditing</span>
+          </div>
+        </div>
+        <div class="bottom">
+          <div class="hashtags">
+            <span>#videoeditor</span><br>
+            <span>#capcut</span> #reels<br>
+            <span>#trending</span>
+          </div>
+          <div class="side-actions">
+            <div class="action">
+              <div class="action-icon">❤️</div>
+              <div class="action-count">248K</div>
+            </div>
+            <div class="action">
+              <div class="action-icon">💬</div>
+              <div class="action-count">3.2K</div>
+            </div>
+            <div class="action">
+              <div class="action-icon">↗️</div>
+              <div class="action-count">Share</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAPHIC 8: TRAVEL REEL COVER -->
+  <div class="card-wrap">
+    <div class="card-label">Travel Reel Cover <span>9:16</span></div>
+    <div class="ig-travel">
+      <div class="sky"></div>
+      <div class="stars"></div>
+      <div class="horizon-glow"></div>
+      <div class="sun"></div>
+      <div class="mountains"></div>
+      <div class="water"></div>
+      <div class="content">
+        <div class="top-info">
+          <div class="location-tag">📍 Kashmir, Pakistan</div>
+          <div class="reel-badge">
+            <div class="play-circle">▶</div>
+            Reel
+          </div>
+        </div>
+        <div class="bottom-text">
+          <div class="dest-name">Heaven<br>on <em>Earth</em></div>
+          <div class="travel-meta">
+            <div class="meta-item"><span class="meta-icon">⏱</span> 60 sec edit</div>
+            <div class="meta-item"><span class="meta-icon">📷</span> 4K footage</div>
+            <div class="meta-item"><span class="meta-icon">🎵</span> Original audio</div>
+          </div>
+          <div class="watch-btn">▶ Watch Reel</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- =================== ROW 3: YOUTUBE & FACEBOOK =================== -->
+<div class="section-head">▶ YouTube Thumbnail + 📘 Facebook Post</div>
+<div class="grid grid-2">
+
+  <!-- GRAPHIC 4: YOUTUBE THUMBNAIL -->
+  <div class="card-wrap">
+    <div class="card-label">YouTube Thumbnail <span>1280×720</span></div>
+    <div class="yt-thumb">
+      <div class="bg-split"></div>
+      <div class="bg-dark"></div>
+      <div class="bg-pattern"></div>
+      <div class="content">
+        <div class="left">
+          <div class="ep-badge">▶ Tutorial</div>
+          <div class="main-title">
+            Edit Like<br>A <span class="highlight">PRO</span><br>in 10 Min
+          </div>
+          <div class="sub-text">CapCut secrets that<br>top creators don't share</div>
+        </div>
+        <div class="right">
+          <div class="big-stat">
+            <div class="stat-num">10<br>MIN</div>
+            <div class="stat-label">Watch Time</div>
+          </div>
+          <div class="yt-logo">
+            <span class="yt-icon">▶</span>
+            YouTube
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GRAPHIC 6: FACEBOOK FOOD POST -->
+  <div class="card-wrap">
+    <div class="card-label">Facebook Restaurant Post <span>1080×1080</span></div>
+    <div class="fb-food">
+      <div class="bg-warm"></div>
+      <div class="top-banner"></div>
+      <div class="content">
+        <div class="food-icon-area">
+          <div class="dish-emoji">🍛</div>
+        </div>
+        <div class="text-area">
+          <div class="special-tag"><span>🔥 Today's Special</span></div>
+          <div class="dish-name">Karachi<br><em>Special</em><br>Biryani</div>
+          <div class="price-row">
+            <div class="price">Rs 450</div>
+            <div class="price-old">Rs 600</div>
+          </div>
+          <div class="cta-btn">Order Now →</div>
+        </div>
+        <div class="bottom-row">
+          <div class="restaurant">Spice of Karachi</div>
+          <div class="fb-tag">Facebook Post</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- DOWNLOAD / USAGE TIPS -->
+<div class="download-section">
+  <h3>How to Use These in Your Portfolio</h3>
+  <p>These are your sample Canva-style designs. Screenshot each one at full size and upload directly into your portfolio's 8 project slots. They prove you understand different content styles, niches, and formats.</p>
+  <div class="dl-tips">
+    <div class="dl-tip">
+      <div class="t-label">📸 Fitness Post</div>
+      <div class="t-val">Goes in Portfolio Slot 5 — "Instagram Post Design"</div>
+    </div>
+    <div class="dl-tip">
+      <div class="t-label">👗 Fashion Post</div>
+      <div class="t-val">Goes in Portfolio Slot 6 — shows versatility across niches</div>
+    </div>
+    <div class="dl-tip">
+      <div class="t-label">💜 Quote Story</div>
+      <div class="t-val">Instagram Story format — add to your social media work section</div>
+    </div>
+    <div class="dl-tip">
+      <div class="t-label">▶ YT Thumbnail</div>
+      <div class="t-val">Goes in Slot 6 — "YouTube Thumbnail" card in portfolio</div>
+    </div>
+    <div class="dl-tip">
+      <div class="t-label">🎵 TikTok Cover</div>
+      <div class="t-val">Use as TikTok cover in Reels &amp; TikToks filter section</div>
+    </div>
+    <div class="dl-tip">
+      <div class="t-label">🍛 Facebook Post</div>
+      <div class="t-val">Demonstrates local client work capability (Pakistani market)</div>
+    </div>
+    <div class="dl-tip">
+      <div class="t-label">📅 Tips Carousel</div>
+      <div class="t-val">Goes in Slot 7 — "Content Calendar Design" card</div>
+    </div>
+    <div class="dl-tip">
+      <div class="t-label">🏔 Travel Reel</div>
+      <div class="t-val">Add to Reels section — shows storytelling through video covers</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
